@@ -1,0 +1,6 @@
+  "access_token": "ya29.a0AUAcZiYIq5ldWaoBZYjyMFLUwc6QNmJZbWOTHUCVTJn777Cn31ayP3QzU7YQXz62VvFMJEtUFYQrbC0Ba15yXaax3unJv3Oo5vknKGAFI7bdFzCeu4uowC-0BUcXWoSV4c5lgUABHD9R2PiNNmcIzpm6vmYOdn4YUt2caXizbHsP8skiMhazZPB2nCl45xIhBpDScB8aCgYKAbkSARASFQHGX2Miz_gK3tFFQylXnojDor6T_Q0206", 
+  "refresh_token_expires_in": 604799, 
+  "expires_in": 3599, 
+  "token_type": "Bearer", 
+  "scope": "https://www.googleapis.com/auth/gmail.modify", 
+  "refresh_token": "1//043rc6pZaqnlvCgYIARAAGAQSSQF-L9Iro47C3caxjMWWf3grGYRqihq2UwqVo9em4n4gAoJ63ijhQ5uzaxxsxzPAJhHUQRMWgRV7IEm40tZJCYQarpY4pq1pYmg"
